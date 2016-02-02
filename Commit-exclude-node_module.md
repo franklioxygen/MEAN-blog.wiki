@@ -1,0 +1,1 @@
+edit .git/info/exclude
